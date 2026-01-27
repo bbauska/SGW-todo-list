@@ -1,4 +1,4 @@
-# Framework Name • [TodoMVC](http://todomvc.com)
+# Framework Name • [Silus Todo List](http://silus-todo.bauska.org)
 
 > Official description of the Silus todo list
 
