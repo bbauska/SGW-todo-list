@@ -1,4 +1,4 @@
-# Framework Name • [Silus Todo List](http://silus-todo.bauska.org)
+# Framework Name • [Silus Todo List](http://SGW-todO.bauska.org)
 
 > Official description of the Silus todo list
 
